@@ -1,6 +1,7 @@
 # Mitglieder & Vetretene Institutionen
 
 - Christoph Bartmann, Universitäts- und Stadtbibliothek Köln
+- Dr. Andreas Bender, Machine Learning Consulting Unit, Munich Center for Machine Learning, LMU München
 - Dr. Vincent Christlein, Pattern Recognition Lab / Computer Science 5, Friedrich-Alexander-Universität Erlangen-Nürnberg
 - Daniel Erdmann, BBF \| Bibliothek für Bildungsgeschichtliche Forschung des DIPF, Berlin
 - Stefan von der Heide, CCS Content Conversion Specialists GmbH, Hamburg
