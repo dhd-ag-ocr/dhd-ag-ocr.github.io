@@ -24,7 +24,7 @@ Weitere Termine folgen. Wenn du Interesse hast, selbst eine Coffee Lexture zu ha
 - 15:00-15:15 Kaffeepause
 - 15:15-16:00 Jan Kamlah (Universitätsbibliothek Mannheim): Bridging the Gap to Vision-LLM Output with SpotlightOCR: Vorstellung eines regionen- und tabellenfokussierten OCR-Editors
 - 16:00-16:45 Einblicke in den historischen Bestand der UB Tübingen (Dorothee Huff)
-- 16:45-17:00 Stefan von der Heide (CSS): Automatic Newspaper Article Headline Correction using AI
+- 16:45-17:00 Stefan von der Heide (CSS): Automatic Newspaper Article Headline Correction using AI ([Folien](slides/2026-11-25_vdHeide-NewspaperArticleOCR.pdf))
 - 17:00-17:30 Robert Sachunsky (SLUB Dresden): Abschluss OCR-D Layoutanalyse: Eynollah mit Beispielen ([Folien](https://hackmd.io/@bertsky/ocrd-layout-final#/))
 - 18:30 Uhr Abendessen auf Selbstzahlerbasis im Neckarmüller (Speisekarte)
 
