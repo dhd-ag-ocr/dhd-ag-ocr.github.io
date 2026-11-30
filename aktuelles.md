@@ -31,8 +31,8 @@ Weitere Termine folgen. Wenn du Interesse hast, selbst eine Coffee Lexture zu ha
 **26. November 2026**
 - 9:00-9:30 Uhr Einblicke in den historischen Bestand der UB Tübingen (Dorothee Huff)
 - 09:30-10:00 Kaffee und Organisatorisches
-- 10:00-10:30 Andreas Bender (LMU München): An engine layer for eScriptorium: swapping OCR and HTR models without touching the core
-- 10:30-11:30 Maximilian Nöth (Uni Würzburg):LAREX in Action
+- 10:00-10:30 Andreas Bender (LMU München): An engine layer for eScriptorium: swapping OCR and HTR models without touching the core ([Folien](slides/2026-11-26_Bender_eScriptorium.pdf))
+- 10:30-11:30 Maximilian Nöth (Uni Würzburg):LAREX in Action ([Folien](slides/2026-11-26_Bender_eScriptorium.pdf))
 - 11:30-12:00 Kaffeepause
 - 12:00-14:00 Barcamp
 
