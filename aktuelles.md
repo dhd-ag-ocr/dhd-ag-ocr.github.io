@@ -15,6 +15,26 @@ Weitere Termine folgen. Wenn du Interesse hast, selbst eine Coffee Lexture zu ha
 ---
 
 ### Archiv
+#### Präsenztreffen am 25. und 26. November 2026 in Tübingen
+**Programm**:  
+**25. November 2026**
+- 13.30-14:00 Ankommen und Begrüßung
+- 14:00-14:30 Clarissa Kopanitsak (KIT): Auslesen handschriftlicher Matrikelkarten in ein strukturiertes Format mit KI ([Folien](
+- 14:30-15:00 Dr. Vincent Christlein (FAU Erlangen-Nürnberg): Efficient Vision-Language Models for Document Analysis 
+- 15:00-15:15 Kaffeepause
+- 15:15-16:00 Jan Kamlah (Universitätsbibliothek Mannheim): Bridging the Gap to Vision-LLM Output with SpotlightOCR: Vorstellung eines regionen- und tabellenfokussierten OCR-Editors
+- 16:00-16:45 Einblicke in den historischen Bestand der UB Tübingen (Dorothee Huff)
+- 16:45-17:00 Stefan von der Heide (CSS): Automatic Newspaper Article Headline Correction using AI
+- 17:00-17:30 Robert Sachunsky (SLUB Dresden): Abschluss OCR-D Layoutanalyse: Eynollah mit Beispielen ([Folien](https://hackmd.io/@bertsky/ocrd-layout-final#/))
+- 18:30 Uhr Abendessen auf Selbstzahlerbasis im Neckarmüller (Speisekarte)
+
+**26. November 2026**
+- 9:00-9:30 Uhr Einblicke in den historischen Bestand der UB Tübingen (Dorothee Huff)
+- 09:30-10:00 Kaffee und Organisatorisches
+- 10:00-10:30 Andreas Bender (LMU München): An engine layer for eScriptorium: swapping OCR and HTR models without touching the core
+- 10:30-11:30 Maximilian Nöth (Uni Würzburg):LAREX in Action
+- 11:30-12:00 Kaffeepause
+- 12:00-14:00 Barcamp
 
 #### Vergangene Coffee Lectures
 
