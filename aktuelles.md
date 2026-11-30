@@ -2,9 +2,9 @@
 
 ### Ankündigungen  
 
-#### AG Treffen am  25./26. November 2026 an der UB Tübingen
-- Inhalt: Vorträge & Barcamp
-- Die [Anmeldung](https://terminplaner6.dfn.de/b/cf59aaef6b355ce350245f6b974c4a16-1863279) ist bis zum 30. September 2026 möglich.
+#### Nächstes AG-Treffen auf der [DHd 2027 in Marburg](https://dhd2027.digitalhumanities.de/) (1. bis 5. März 2027)
+
+Weitere Informationen folgen
 
 #### Anstehende Coffee Lectures ☕
 
@@ -19,7 +19,7 @@ Weitere Termine folgen. Wenn du Interesse hast, selbst eine Coffee Lexture zu ha
 **Programm**:  
 **25. November 2026**
 - 13.30-14:00 Ankommen und Begrüßung
-- 14:00-14:30 Clarissa Kopanitsak (KIT): Auslesen handschriftlicher Matrikelkarten in ein strukturiertes Format mit KI ([Folien](
+- 14:00-14:30 Clarissa Kopanitsak (KIT): Auslesen handschriftlicher Matrikelkarten in ein strukturiertes Format mit KI 
 - 14:30-15:00 Dr. Vincent Christlein (FAU Erlangen-Nürnberg): Efficient Vision-Language Models for Document Analysis 
 - 15:00-15:15 Kaffeepause
 - 15:15-16:00 Jan Kamlah (Universitätsbibliothek Mannheim): Bridging the Gap to Vision-LLM Output with SpotlightOCR: Vorstellung eines regionen- und tabellenfokussierten OCR-Editors
@@ -32,7 +32,7 @@ Weitere Termine folgen. Wenn du Interesse hast, selbst eine Coffee Lexture zu ha
 - 9:00-9:30 Uhr Einblicke in den historischen Bestand der UB Tübingen (Dorothee Huff)
 - 09:30-10:00 Kaffee und Organisatorisches
 - 10:00-10:30 Andreas Bender (LMU München): An engine layer for eScriptorium: swapping OCR and HTR models without touching the core ([Folien](slides/2026-11-26_Bender_eScriptorium.pdf))
-- 10:30-11:30 Maximilian Nöth (Uni Würzburg):LAREX in Action ([Folien](slides/2026-11-26_Bender_eScriptorium.pdf))
+- 10:30-11:30 Maximilian Nöth (Uni Würzburg):LAREX in Action ([Folien](slides/2026-11-26_Nöth_LAREX.pdf))
 - 11:30-12:00 Kaffeepause
 - 12:00-14:00 Barcamp
 
