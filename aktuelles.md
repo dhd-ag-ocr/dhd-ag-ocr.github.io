@@ -20,7 +20,7 @@ Weitere Termine folgen. Wenn du Interesse hast, selbst eine Coffee Lexture zu ha
 **25. November 2026**
 - 13.30-14:00 Ankommen und Begrüßung
 - 14:00-14:30 Clarissa Kopanitsak (KIT): Auslesen handschriftlicher Matrikelkarten in ein strukturiertes Format mit KI 
-- 14:30-15:00 Dr. Vincent Christlein (FAU Erlangen-Nürnberg): Efficient Vision-Language Models for Document Analysis 
+- 14:30-15:00 Dr. Vincent Christlein (FAU Erlangen-Nürnberg): Efficient Vision-Language Models for Document Analysis ([Folien](slides/2026-11-25_Christlein_Efficient-VLMs.pdf))
 - 15:00-15:15 Kaffeepause
 - 15:15-16:00 Jan Kamlah (Universitätsbibliothek Mannheim): Bridging the Gap to Vision-LLM Output with SpotlightOCR: Vorstellung eines regionen- und tabellenfokussierten OCR-Editors
 - 16:00-16:45 Einblicke in den historischen Bestand der UB Tübingen (Dorothee Huff)
